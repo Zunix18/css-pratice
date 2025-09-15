@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+:root {
+    --hlr: #4f8cff;         /* светло-синий для header */
+    --mlr: #fff7cf;         /* светлый беж для main */
+    --flr: #ffe066;         /* жёлтый для footer */
+    --shadow: #1b3b5a;      /* глубокий синий для тени */
+}
+body{
+    height: 100vh;
+    background: #e4ecfa;    /* светлый фон страницы */
+}
+.header{
+    height: 30vh;
+    background-color: var(--hlr);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border: 8px solid #1b3b5a;
+    border-bottom: none;
+    border-top: none;
+}
+.main{
+    height:40vh;
+    background-color: var(--mlr);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 8px solid #4f8cff;
+    border-bottom:none;
+    border-top: none;
+}
+.footer{
+    background-color: var(--flr);
+    height:30vh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    border: 8px solid #1b3b5a;
+    border-bottom: none;
+    border-top: none;
+}
+p{
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: #274060;
+    font-size: 30px;
+    padding: 20px;
+    margin: 10px;
+    word-break: break-word;
+    letter-spacing: 10px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    box-shadow: 1px 5px 15px var(--shadow);
+}
+.header:hover p {
+    background-color: #1b3b5a;
+    color: #ffe066;
+    transition: 0.8s;
+}
+.header:hover {
+    background-color: #1b3b5a;
+    transition: 0.8s;
+}
+.main p{
+    color: #1b3b5a;
+    background-color: #ffe066;
+}
+.main:hover p {
+    background-color: #4f8cff;
+    color: #fff7cf;
+    transition: 0.8s;
+}
+.main:hover {
+    background-color: #fff7cf;
+    transition: 0.8s;
+}
+.footer:hover p {
+    background-color: #4f8cff;
+    color: #fff7cf;
+    transition: 0.8s;
+}
+.footer:hover {
+    background-color: #274060;
+    transition: 0.8s;
+}
